@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="LoveSpark - Find your perfect match online! Sign up, browse profiles, and connect with amazing people." />
+  <meta name="keywords" content="dating, matchmaking, online love, relationships, connections, meet singles" />
+  <meta name="author" content="Vincent Ansah">
+  <title>LoveSpark</title>
+
+  <!-- Font Awesome for Social Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="icon" href="https://via.placeholder.com/16x16.png" type="image/x-icon">
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #d1517c;
+      color: #fff;
+    }
+
+    header nav ul {
+      display: flex;
+      list-style: none;
+      background: #ec3b5c;
+      padding: 1em;
+      justify-content: center;
+      margin: 0;
+    }
+
+    nav ul li {
+      margin: 0 1em;
+    }
+
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1.1em;
+    }
+
+    nav ul li a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 2em;
+      text-align: center;
+    }
+
+    form input, form button {
+      display: block;
+      margin: 10px auto;
+      padding: 0.7em;
+      width: 80%;
+      max-width: 300px;
+      border: 1px solid #eb2323;
+      border-radius: 5px;
+    }
+
+    form button {
+      background-color: #eb294d;
+      color: white;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    form button:hover {
+      background-color: #c71c43;
+    }
+
+    .profile-picture {
+      width: 350px;
+      border-radius: 50%;
+      margin-bottom: 1em;
+    }
+
+    .match {
+      background: #b8066e;
+      margin: 1em auto;
+      padding: 1em;
+      border-radius: 10px;
+      max-width: 600px;
+      text-align: left;
+    }
+
+    .match img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      margin-bottom: 0.5em;
+    }
+
+    footer {
+      background: #e70d94;
+      color: white;
+      text-align: center;
+      padding: 1em 0;
+      margin-top: 2em;
+    }
+
+    footer .socials a {
+      color: white;
+      margin: 0 15px;
+      font-size: 1.5em;
+      text-decoration: none;
+    }
+
+    footer .socials a:hover {
+      color: #0f81df;
+    }
+
+    @media (max-width: 576px) {
+      .profile-picture, .match img {
+        width: 100%;
+      }
+
+      form input, form button {
+        width: 95%;
+      }
+
+      header nav ul {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#profile">Profile</a></li>
+        <li><a href="#matches">Matches</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home">
+    <h1>Find Your Match!</h1>
+    <form onsubmit="event.preventDefault(); alert('Signed up successfully!');">
+      <label for="name">Name</label>
+      <input id="name" type="text" placeholder="Name" required />
+
+      <label for="email">Email</label>
+      <input id="email" type="email" placeholder="Email" required />
+
+      <label for="password">Password</label>
+      <input id="password" type="password" placeholder="Password" required />
+
+      <button type="submit">Sign Up</button>
+    </form>
+  </section>
+
+  <!-- Profile Section -->
+  <section id="profile">
+    <h2>Your Profile</h2>
+    <img src="assets/baddies.jpg" alt="Profile picture of Lady Bee" class="profile-picture" />
+    <p><strong>Name:</strong> Lady Bee</p>
+    <p><strong>Age:</strong> 25</p>
+    <p><strong>Interests:</strong> Hiking, Reading, Music</p>
+  </section>
+
+  <!-- Matches Section -->
+  <section id="matches">
+    <h2>Your Matches</h2>
+
+    <!-- Match Cards -->
+    <div class="match"><img src="assets/guy 1.jpg" alt="Wyatt Jackson"><p><strong>Name:</strong> Wyatt Jackson</p><p><strong>Age:</strong> 23</p><p><strong>Interests:</strong> Traveling, Cooking, Photography</p></div>
+
+    <div class="match"><img src="assets/girl 1.jpg" alt="Elsie Kit"><p><strong>Name:</strong> Elsie Kit</p><p><strong>Age:</strong> 27</p><p><strong>Interests:</strong> Reading, Learning</p></div>
+
+    <div class="match"><img src="assets/girl 2.jpg" alt="Jane Doe"><p><strong>Name:</strong> Jane Doe</p><p><strong>Age:</strong> 23</p><p><strong>Interests:</strong> Traveling, Cooking</p></div>
+
+    <div class="match"><img src="assets/girl 3.jpg" alt="Guinevere Willa"><p><strong>Name:</strong> Guinevere Willa</p><p><strong>Age:</strong> 28</p><p><strong>Interests:</strong> Cooking, Photography</p></div>
+
+    <div class="match"><img src="assets/girl 4.jpg" alt="Cressida Esme"><p><strong>Name:</strong> Cressida Esme</p><p><strong>Age:</strong> 30</p><p><strong>Interests:</strong> Traveling, Photography</p></div>
+
+    <div class="match"><img src="assets/girl 5.jpg" alt="Sybil Elsaboth"><p><strong>Name:</strong> Sybil Elsaboth</p><p><strong>Age:</strong> 29</p><p><strong>Interests:</strong> Dancing, Music</p></div>
+
+    <div class="match"><img src="assets/girl 6.jpg" alt="Elsa Gee"><p><strong>Name:</strong> Elsa Gee</p><p><strong>Age:</strong> 26</p><p><strong>Interests:</strong> Having fun</p></div>
+
+    <div class="match"><img src="assets/girl 7.jpg" alt="Aaliyah"><p><strong>Name:</strong> Aaliyah</p><p><strong>Age:</strong> 30</p><p><strong>Interests:</strong> Tweaking, Singing</p></div>
+
+    <div class="match"><img src="assets/guy 2.jpg" alt="Vincent Ansah"><p><strong>Name:</strong> Vincent Ansah</p><p><strong>Age:</strong> 27</p><p><strong>Interests:</strong> Like Girls, Like Joking</p></div>
+
+    <div class="match"><img src="assets/guy 3.jpg" alt="Pablo Excoba"><p><strong>Name:</strong> Pablo Excoba</p><p><strong>Age:</strong> 30</p><p><strong>Interests:</strong> Chilling</p></div>
+
+    <div class="match"><img src="assets/girl 9.jpg" alt="Sarah Kits"><p><strong>Name:</strong> Sarah Kits</p><p><strong>Age:</strong> 24</p><p><strong>Interests:</strong> Chilling, Tweaking</p></div>
+
+    <div class="match"><img src="assets/girl 8.jpg" alt="Elisha Fynn"><p><strong>Name:</strong> Elisha Fynn</p><p><strong>Age:</strong> 27</p><p><strong>Interests:</strong> Football, Music</p></div>
+
+    <div class="match"><img src="assets/girl 10.jpg" alt="Lodina Kiki"><p><strong>Name:</strong> Lodina Kiki</p><p><strong>Age:</strong> 28</p><p><strong>Interests:</strong> Fun</p></div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>Follow me on social media:</p>
+      <div class="socials">
+        <a href="https://github.com/Vincent891" target="_blank" aria-label="Github"><i class="fab fa-github"></i></a>
+        <a href="https://www.instagram.com/vincentansah54" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.youtube.com/@VincentAnsah-p4r" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        <a href="https://t.snapchat.com/vincent_a236688" target="_blank" aria-label="Snapchat"><i class="fab fa-snapchat"></i></a>
+      </div>
+      <p class="mt-3">© 2025 Vincent ANSAH. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
